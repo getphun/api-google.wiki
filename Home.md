@@ -43,7 +43,7 @@ Membuat google api client baru dengan nama `$name`. Fungsi ini akan memanggil `a
 
 ## forRAnalytics($sa_file=null)
 
-Mengambil google api client untuk google analytics.
+Mengambil google api client untuk google analytics. Fungsi ini akan membuat google api client baru dengan nama `r-ga`.
 
 ```php
 /**
