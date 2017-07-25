@@ -51,3 +51,13 @@ Mengambil google api client untuk google analytics. Fungsi ini akan membuat goog
  * @return object google api client.
  */
 ```
+
+## getGAClient()
+
+Membuat dan mengembalikan ga client service.
+
+```php
+/**
+ * @return object instanceOf Google_Service_Analytics
+ */
+```
